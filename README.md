@@ -66,4 +66,3 @@ mvn clean package
 
 `target/knyga-vidgukiv-1.0-SNAPSHOT.war`
 
-Посилання на репозиторій: <додати>
